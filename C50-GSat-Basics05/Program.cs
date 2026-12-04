@@ -4,6 +4,7 @@
     {
         private string password = "secret";
         internal int copiesInStock = 5;
+        public string Title;
     }
     internal class Program
     {
@@ -17,9 +18,16 @@
 
             #region Question 2
             //Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile? Why ?
-            Book book = new Book();
-            Console.WriteLine(book.copiesInStock);  
+            //Book book = new Book();
+            //Console.WriteLine(book.copiesInStock);  
             //yes it compile because internal can be accessed in any place inside the same project
+            #endregion
+
+            #region Question 3
+            //Add a public string Title; field to Book. Set it and print it from Main.
+            Book book = new Book();
+            book.Title = "Clean Code";
+            Console.WriteLine(book.Title);
             #endregion
         }
     }
